@@ -12,7 +12,7 @@
 ```ts
 const sectionName = "AI";
 ```
-[![AI](https://go-skill-icons.vercel.app/api/icons?i=claude,chatgpt,gemini,mcp,n8n)](#)
+[![AI](./assets/skills-ai.svg)](#)
 ```ts
 const sectionName = "MAIN_LANGUAGES";
 ```
@@ -20,7 +20,7 @@ const sectionName = "MAIN_LANGUAGES";
 ```ts
 const sectionName = "FRAMEWORKS";
 ```
-[![Frameworks](https://go-skill-icons.vercel.app/api/icons?i=dotnet,react,reactnative,expo,nodejs,angular,spring)](#)
+[![Frameworks](./assets/skills-frameworks.svg)](#)
 ```ts
 const sectionName = "MAIN_TOOLS";
 ```
